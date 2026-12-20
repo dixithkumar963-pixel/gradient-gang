@@ -1,0 +1,53 @@
+{
+  "name": "firstearn",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node scripts/app.mjs --dev",
+    "build": "node scripts/app.mjs --build",
+    "start": "node scripts/app.mjs",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/core/*.test.ts",
+    "mock": "node scripts/mock.mjs",
+    "check:api": "node scripts/check.mjs",
+    "check:core": "node scripts/check-core.mjs",
+    "seed": "node --env-file=.env.local scripts/seed.mjs",
+    "build:app": "node scripts/app.mjs --build",
+    "start:app": "node scripts/app.mjs"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "1.1.0",
+    "@fontsource-variable/bricolage-grotesque": "5.3.2",
+    "@fontsource-variable/geist": "5.3.1",
+    "@fontsource-variable/geist-mono": "5.3.1",
+    "@supabase/ssr": "0.12.7",
+    "@supabase/supabase-js": "2.120.1",
+    "clsx": "2.1.1",
+    "fflate": "0.8.4",
+    "lucide-react": "0.552.0",
+    "next": "16.5.3",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1",
+    "sharp": "0.35.6",
+    "tailwind-merge": "3.7.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3"
+  }
+}
